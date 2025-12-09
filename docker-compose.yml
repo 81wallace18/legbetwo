@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      NODE_ENV: production
+      # GEMINI_API_KEY: "coloque_aqui_se_precisar_no_build"
+    restart: unless-stopped
+
